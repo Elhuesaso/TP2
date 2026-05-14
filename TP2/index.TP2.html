@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CABAÑAS SQL</title>
+</head>
+<body>
+    <!--INICIO-->
+    <header>
+        Cabaña SQL
+        <nav>
+            <a href="el complejo">El complejo</a>
+            <a href="ubicacion"> Ubicación</a>
+            <a href="las_cabañas">Las cabañas</a>
+            <a href="consultas">Consultas</a>
+        </nav>
+    </header>
+    <!--TITULO-->
+    <h1>
+        CABAÑAS SQL
+    </h1>
+    <h3>
+        Descubre el poder de las relaciones
+    </h3>
+    <button>
+        <a href="#ubicacion">Conocenos</a>
+    </button>
+    <button>
+        <a href="#cabañas">Cabañas</a>
+    </button>
+    <section id="ubicacion">
+        <!--INTRODUCCIÓN-->
+        <h2>
+            Conoce nuestro complejo
+        </h2>
+        <p>
+            Ubicado en una calle cerrada contra la montaña, 
+            a una cuadra del lago Lacar y a cuatro del centro de la ciudad, 
+            es el lugar ideal para descansar estando cerca de todo.
+        </p>
+        <ul>
+            <li>
+                Piscina climatizada
+            </li>
+            <li>
+                Quincho cerrado con parrilla
+            </li>
+            <li>
+                Cocheras cubiertas
+            </li>
+            <li>
+                Juegos infantiles
+            </li>
+            <li>
+                Solarium
+            </li>
+        </ul>
+        <img src="TP2/assets/cabañas.jpg" alt="Una imagen de una cabaña">
+    </section>
+    <section id="ubicacion">
+        <!--SECCIÓN DE LA UBICACIÓN-->
+        <h3>
+            Conoce nuestra excelente ubicación
+        </h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3049.0736369199963!2d-71.35763162468878!3d-40.16291417148154!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96110e6d834f86ef%3A0x3476a3492cfd2772!2sApart%20Rose%20Garden!5e0!3m2!1ses-419!2sar!4v1778745416596!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            width="400"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <div>
+            <h3>
+                Vas a estar cerca de todo
+            </h3>
+            <h4>
+                Distancia desde el complejo
+            </h4>
+            <ul>
+                <li>
+                    5 minutos de la costanera del lago Lacar
+                </li>
+                <li>
+                    10 minutos del centro del centro cívico
+                </li>
+                <li>
+                    30 minutos del cerro chapelco
+                </li>
+                <li>
+                    5 minutos del inicio de la ruta de 7 lagos
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section>
+        <!--SECCIÓN DE LAS CABAÑAS-->
+        <h2>
+            Descubrí el placer de descansar como si estuvieras en casa
+        </h2>
+    </section>
+    <section>
+        <!--CONSULTAS-->
+        <h3>
+            Consulta sobre disponibilidad
+        </h3>
+        <form action="contactos.php" id="formulario">
+            <div>
+                <h4>
+                    Fecha de ingreso
+                </h4>
+                <label for="fecha_i" id="fecha_ingreso">
+                    <input type="datetime_local">
+                </label>
+            </div>
+            <div>
+                <h4>
+                    Fecha de salida
+                </h4>
+                <label for="fecha_s" id="fecha_salida">
+                    <input type="datetime-local">
+                </label>
+            </div>
+            <div>
+                <h4>
+                    Adultos
+                </h4>
+                <label for="adultos" id="cant_adultos">
+                    <input type="number">
+                </label>
+            </div>
+            <div>
+                <h4>
+                    Menores
+                </h4>
+                <label for="menores" id="cant_menores">
+                    <input type="number">
+                </label>
+            </div>
+            <div>
+                <h4>
+                    Nombre Completo
+                </h4>
+                <label for="nombre" id="nombre_usuario">
+                    <input type="text">
+                </label>
+            </div>
+            <div>
+                <h4>
+                    Teléfono
+                </h4>
+                <label for="telefono" id="num_telefono">
+                    <input type="number">
+                </label>
+            </div>
+            <div>
+                <h4>
+                    Email
+                </h4>
+                <label for="Email" id="email_usuario">
+                    <input type="email">
+                </label>
+            </div>
+            <div>
+                <h4>
+                    Mensaje
+                </h4>
+                <label for="mensaje" id="mensaje_usuario">
+                    <textarea id="comentario"></textarea>
+                </label>
+            </div>
+            <div>
+                <button>
+                    Consultar
+                </button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <section>
+            <h2>
+                Contacto
+            </h2>
+            <ul>
+                <li>
+                    Correo:
+                    Cabañas@sma.com.ar
+                </li>
+                <li>
+                    Teléfono:
+                    2944-202020
+                </li>
+                <li>
+                    Whatsapp:
+                    2944-202020
+                </li>
+                <li>
+                    Ubicación:
+                    Coronel Diaz 1156
+                </li>
+            </ul>
+        </section>
+    </footer>
+</body>
+</html>
